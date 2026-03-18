@@ -1,0 +1,1 @@
+To host the website here the terminal prompt: python3 -m http.server 8000
